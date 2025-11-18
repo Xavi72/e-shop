@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+
+@theme  {
+  --color-primary: #192828; 
+  --color-secondary: #F54927; 
+  --color-retrobrown: #460809;
+  --color-retroyellow: #DCAA0B;
+  --color-retroorange: #CA3E0A;
+  --color-retrored: #B5000B;
+  --color-retrocream: #F9EDC3;
+
+}
+
+/* 
+  --retro-yellow: #FBD431;
+  --retro-orange: #F28A0F;
+  --retro-red: #E5340B;
+  --retro-brown: #A56A42;
+  --retro-cyan: #096496;
+  --retro-navy: #28285E;
+  --retro-cream: #FFE7BD */
