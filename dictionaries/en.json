@@ -1,4 +1,18 @@
 {
+    "menu": [
+        {
+            "name": "Collectibles",
+            "href": "/en/collectibles"
+        },
+        {
+            "name": "Parts",
+            "href": "/en/parts"
+        },
+        {
+            "name": "Accessories",
+            "href": "/en/accessories"
+        }
+    ],
     "landing": {
         "title": "Welcome"
     }
