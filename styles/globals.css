@@ -5,6 +5,12 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme  {
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 920px;
+  --breakpoint-xl: 1024px;
+  --breakpoint-2xl: 1280px;
+
   --color-primary: #192828; 
   --color-secondary: #F54927; 
   --color-retrobrown: #460809;
