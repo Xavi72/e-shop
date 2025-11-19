@@ -1,8 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* webpack(config) {
-    const fileLoaderRule = config.module.rules.find((rule) =>
+  webpack(config) {
+    const fileLoaderRule = config.module.rules.find((rule: any) =>
       rule.test?.test?.(".svg")
     );
     config.module.rules.push(
@@ -21,7 +21,7 @@ const nextConfig: NextConfig = {
     fileLoaderRule.exclude = /\.svg$/i;
 
     return config;
-  }, */
+  },
   turbopack: {
     rules: {
       "*.svg": {
