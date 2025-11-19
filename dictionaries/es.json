@@ -1,20 +1,24 @@
 {
-    "menu": [
-        {
-            "name": "Coleccionables",
-            "href": "/es/coleccionables"
-        },
-        {
-            "name": "Piezas",
-            "href": "/es/piezas"
-        },
-        {
-            "name": "Accesorios",
-            "href": "/es/accesorios"
-        }
-    ],
-    "landing": {
-        "title": "Bienvenido"
+  "menu": [
+    {
+      "name": "Piezas & Recambios",
+      "href": "/es/piezas"
+    },
+    {
+      "name": "Accesorios",
+      "href": "/es/accesorios"
+    },
+    {
+      "name": "Coleccionables",
+      "href": "/es/coleccionables"
     }
-
+  ],
+  "landing": {
+    "title": "Bienvenido",
+    "hero": {
+      "title1": "Classic",
+      "title2": "Heritage",
+      "subtitle": "Curated parts, accesories and collectibles for you and your 911."
+    }
+  }
 }

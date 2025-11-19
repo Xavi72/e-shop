@@ -1,15 +1,13 @@
 import Hero from "@/components/molecules/homepage/hero";
+import { getDictionary } from "@/app/[lang]/dictionaries";
 
-export default function Home() {
+export default async function Home({ params }: { params: { lang: string } }) {
+  const { lang } = await params;
+  const dict = await getDictionary(lang);
+
   return (
-    <div className="flex flex-col w-full h-auto  justify-center items-center bg-retrocream pt-24 ">
-      {/*    <div className="flex w-auto h-12 text-primary text-4xl font-semibold ">
-        Classic Heritage
-      </div>
-      <div className="flex w-48 h-12 bg-retrored"></div>
-      <div className="flex w-48 h-12 bg-retroorange"></div>
-      <div className="flex w-48 h-12 bg-retroyellow"></div> */}
-      <Hero />
+    <div className="flex flex-col w-full h-auto justify-center items-center">
+      <Hero dict={dict} />
       <section className="flex flex-col w-full h-auto min-h-screen justify-center items-center bg-white"></section>
     </div>
   );

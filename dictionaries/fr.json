@@ -1,20 +1,24 @@
 {
-    "menu": [
-        {
-            "name": "Collectionables",
-            "href": "/fr/collectionables"
-        },
-        {
-            "name": "Pièces",
-            "href": "/fr/pieces"
-        },
-        {
-            "name": "Accessoires",
-            "href": "/fr/accessoires"
-        }
-    ],
-    "landing": {
-        "title": "Bienvenue"
+  "menu": [
+    {
+      "name": "Pièces détachées",
+      "href": "/fr/pieces"
+    },
+    {
+      "name": "Accessoires",
+      "href": "/fr/accessoires"
+    },
+    {
+      "name": "Collectionables",
+      "href": "/fr/collectionables"
     }
-
+  ],
+  "landing": {
+    "title": "Bienvenue",
+    "hero": {
+      "title1": "Classic",
+      "title2": "Heritage",
+      "subtitle": "Curated parts, accesories and collectibles for the iconic 911."
+    }
+  }
 }
